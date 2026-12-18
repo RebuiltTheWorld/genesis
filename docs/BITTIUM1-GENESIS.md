@@ -7,6 +7,8 @@ Status: independent related publication, not an Original Bitcoin Laboratory arti
 - Website: https://genesis.bittium1.com
 - Publication repository: https://github.com/RebuiltTheWorld/rtw-genesis-project
 - Bitcoin v0.1.5 source fork: https://github.com/RebuiltTheWorld/bitcoin0.1.5
+- Source snapshot release: https://github.com/RebuiltTheWorld/bitcoin0.1.5/releases/tag/source-snapshot-9d7f175
+- Internet Archive preservation item: https://archive.org/details/bitcoin-v0.1.5-github-source-snapshot-9d7f175
 
 ## Relationship to this repository
 
