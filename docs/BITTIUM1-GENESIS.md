@@ -43,3 +43,8 @@ provenance of the historical v0.1.5 release.
 Links between the two projects are navigational only. Their manifests,
 timestamps, claims, identities, and evidence grades remain separate. Any future
 cross-reference should preserve this boundary explicitly.
+
+## Wayback snapshots
+
+- Companion website: https://web.archive.org/web/20261218174059/https://genesis.bittium1.com/
+- Genesis repository: https://web.archive.org/web/20261218174432/https://github.com/RebuiltTheWorld/genesis
