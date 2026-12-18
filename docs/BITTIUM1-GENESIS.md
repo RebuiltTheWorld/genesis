@@ -46,5 +46,6 @@ cross-reference should preserve this boundary explicitly.
 
 ## Wayback snapshots
 
-- Companion website: https://web.archive.org/web/20261218174059/https://genesis.bittium1.com/
+- Initial companion website: https://web.archive.org/web/20261218174059/https://genesis.bittium1.com/
+- Integrated companion website (after archive-links deployment): https://web.archive.org/web/20261218184745/https://genesis.bittium1.com/
 - Genesis repository: https://web.archive.org/web/20261218174432/https://github.com/RebuiltTheWorld/genesis
