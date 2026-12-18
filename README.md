@@ -18,6 +18,10 @@ edition and its differential.)
 
 **New here?** [`START_HERE.md`](START_HERE.md) is one screen: what this is, what it is not, five findings by ID, one command.
 
+### Fork-specific companion publication
+
+This RebuiltTheWorld fork links to the independent [Bittium1 Genesis companion publication](docs/BITTIUM1-GENESIS.md), available at [genesis.bittium1.com](https://genesis.bittium1.com). The companion is a separate tribute/evidence publication, not an Original Bitcoin Laboratory artifact or an input to this repository's findings. Its evidence and provenance boundaries remain separate.
+
 **Findings by ID.** [`FINDINGS-REGISTER.md`](FINDINGS-REGISTER.md) lists every finding with its evidence grade and the artifact it rests on; cite
 the ID (`OBL-F-0001` …). [`CONSTITUTION-REGISTER.md`](CONSTITUTION-REGISTER.md) is the parallel series for
 consensus rules (`OBL-C-0001` …): origin commits, whether their messages describe the change, the argument
