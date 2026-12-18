@@ -49,3 +49,13 @@ cross-reference should preserve this boundary explicitly.
 - Initial companion website: https://web.archive.org/web/20261218174059/https://genesis.bittium1.com/
 - Integrated companion website (after archive-links deployment): https://web.archive.org/web/20261218184745/https://genesis.bittium1.com/
 - Genesis repository: https://web.archive.org/web/20261218174432/https://github.com/RebuiltTheWorld/genesis
+
+## Upstream review status
+
+A cross-reference was proposed to the upstream Original Bitcoin Laboratory repository in
+[original-bitcoin-laboratory/genesis#23](https://github.com/original-bitcoin-laboratory/genesis/pull/23).
+The maintainers closed the pull request without merging on 2026-12-18 because that repository
+does not link or describe other projects. The integration therefore remains specific to the
+RebuiltTheWorld fork and this independent companion publication. The closure records an
+upstream scope decision; it is not evidence for or against the archived bytes or their stated
+comparison boundary.
