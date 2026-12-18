@@ -1,0 +1,43 @@
+# Bittium1 Genesis companion publication
+
+Status: independent related publication, not an Original Bitcoin Laboratory artifact.
+
+## Public endpoint
+
+- Website: https://genesis.bittium1.com
+- Publication repository: https://github.com/RebuiltTheWorld/rtw-genesis-project
+- Bitcoin v0.1.5 source fork: https://github.com/RebuiltTheWorld/bitcoin0.1.5
+
+## Relationship to this repository
+
+The Bittium1 Genesis Project is a separate bilingual digital tribute and evidence
+publication maintained by RebuiltTheWorld. It is not part of the Original Bitcoin
+Laboratory, is not endorsed by that project's maintainers, and is not an input to
+this repository's historical-source, reconstruction, execution, or provenance
+claims.
+
+The companion publication exposes its own canonical texts, SHA-256 manifests,
+reconstruction records, and OpenTimestamps receipts. Those records retain their
+own evidence boundaries. A file hash or timestamp establishes byte identity or
+existence by a given time; it does not by itself establish authorship, ownership,
+control of a Bitcoin key, or the truth of every statement in the file.
+
+## Bitcoin v0.1.5 mirror boundary
+
+The uploaded file `bitcoin0.1.5-master.zip` was checked before publication:
+
+- SHA-256: `315ebc0031d0a5353c2a545b29491ba32a7d6c3a93b034cac41541b283933197`
+- 45 files
+- exact content match to `jackhwl/bitcoin0.1.5` at commit
+  `9d7f1751030ccf569f46f168fd3eceabfa2af15d`
+- preserved as a GitHub fork so the upstream relationship and commit history remain visible
+
+This is a snapshot of that later GitHub repository. It must not be described as
+the original 2009 SourceForge release archive or as independently proving the
+provenance of the historical v0.1.5 release.
+
+## Integration rule
+
+Links between the two projects are navigational only. Their manifests,
+timestamps, claims, identities, and evidence grades remain separate. Any future
+cross-reference should preserve this boundary explicitly.
